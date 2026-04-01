@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Portfolio</string>
+    <string name="nom">Nom</string>
+    <string name="prenom">Prénom</string>
+    <string name="classe">Spécialité / Promotion</string>
+    <string name="remarques">Bio / Résumé</string>
+    <string name="enregistrer">Ajouter un projet</string>
+    <string name="btn_call">Appeler</string>
+    <string name="btn_portfolio">Ajouter portfolio</string>
+    <string name="portfolio_title">Mon Portfolio Mobile</string>
+    <string name="section_realisation">Mes réalisations</string>
+    <string name="project_name">Nom du projet</string>
+    <string name="project_score">Note / Score</string>
+    <string name="project_add">Ajouter</string>
+    <string name="portfolio_description">Présentation personnelle, compétences et projets réalisés dans le cadre du module de développement mobile.</string>
+    <string name="form_title">Ajouter votre portfolio</string>
+    <string name="field_nom">Nom</string>
+    <string name="field_prenom">Prénom</string>
+    <string name="field_dob">Date de naissance</string>
+    <string name="field_experiences">Expériences</string>
+    <string name="field_langues">Langues</string>
+    <string name="field_formations">Formations</string>
+    <string name="btn_add_portfolio">Ajouter</string>
+    <string name="display_title">Portfolio</string>
+    <string name="display_nom">Nom :</string>
+    <string name="display_prenom">Prénom :</string>
+    <string name="display_dob">Date de naissance :</string>
+    <string name="display_experiences">Expériences :</string>
+    <string name="display_langues">Langues :</string>
+    <string name="display_formations">Formations :</string>
+    <string name="display_back">Retour</string>
+    <string name="profile_image_desc">Image du profil</string>
+</resources>

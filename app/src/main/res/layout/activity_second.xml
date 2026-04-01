@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="@drawable/bg_gradient">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/formTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/form_title"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/editNomForm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/field_nom"
+            android:background="@drawable/input_bg"
+            android:textColor="#263238"
+            android:textColorHint="#607D8B"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/editPrenomForm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/field_prenom"
+            android:background="@drawable/input_bg"
+            android:textColor="#263238"
+            android:textColorHint="#607D8B"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/editDobForm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/field_dob"
+            android:inputType="date"
+            android:background="@drawable/input_bg"
+            android:textColor="#263238"
+            android:textColorHint="#607D8B"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/editExperiencesForm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/field_experiences"
+            android:background="@drawable/input_bg"
+            android:textColor="#263238"
+            android:textColorHint="#607D8B"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"
+            android:lines="4"
+            android:gravity="top"/>
+
+        <EditText
+            android:id="@+id/editLanguesForm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/field_langues"
+            android:background="@drawable/input_bg"
+            android:textColor="#263238"
+            android:textColorHint="#607D8B"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/editFormationsForm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/field_formations"
+            android:background="@drawable/input_bg"
+            android:textColor="#263238"
+            android:textColorHint="#607D8B"
+            android:padding="12dp"
+            android:layout_marginBottom="20dp"
+            android:lines="4"
+            android:gravity="top"/>
+
+        <Button
+            android:id="@+id/btnAjouterPortfolio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_add_portfolio"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/btn_style"/>
+
+    </LinearLayout>
+</ScrollView>
